@@ -1,0 +1,26 @@
+# Core ML
+torch>=2.1.0
+torchvision>=0.16.0
+safetensors>=0.4.0
+numpy>=1.24.0
+Pillow>=10.0.0
+tqdm>=4.66.0
+
+# Diffusion + Transformers
+diffusers[torch]>=0.30.0
+transformers>=4.43.0
+accelerate>=0.33.0
+sentencepiece>=0.2.0
+
+# UI
+gradio>=4.44.0
+
+# Evaluation
+open-clip-torch>=2.24.0
+scikit-image>=0.22.0
+
+# NLP utilities
+nltk>=3.9
+
+# Misc
+python-dotenv>=1.0.0

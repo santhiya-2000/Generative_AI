@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / Dist
+build/
+dist/
+*.egg-info/
+
+# Cache / Logs
+*.log
+.cache/
+
+# Local data & outputs
+output/
+outputs/
+*.ckpt
+*.safetensors
+*.pt
+*.bin
+
+# Credentials
+.env
+.env.*
